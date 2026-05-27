@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Shepard Mwamba | AI & Network Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"/>
+<link rel="stylesheet" href="style.css"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+</head>
+<body>
+
+<!-- Progress bar -->
+<div id="scroll-progress"></div>
+
+<!-- Custom cursor -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- Canvas -->
+<canvas id="matrixCanvas"></canvas>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="#hero" class="logo">SM<span>_</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#timeline">Journey</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="theme-toggle" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
+      <button class="hamburger" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <p class="hero-label"><span>//</span> Hello, World</p>
+      <h1 class="hero-name glitch" data-text="Shepard Mwamba">Shepard Mwamba</h1>
+      <p class="hero-subtitle">I'm a <span class="typing"></span></p>
+      <p class="hero-bio">
+        Engineering intelligent systems at the intersection of <strong>AI, networking</strong>, and
+        full-stack development. Building tomorrow's Africa with open-source innovation from Lusaka, Zambia.
+      </p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="cv/Shepard_Mwamba_CV.pdf" download="Shepard_Mwamba_CV.pdf" id="downloadCVbtn">
+          <i class="fa-solid fa-download"></i> Download CV
+        </a>
+        <a href="#projects" class="btn btn-outline">
+          <i class="fa-solid fa-code"></i> View Projects
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <i class="fa-solid fa-paper-plane"></i> Contact
+        </a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/codevega01" class="social-link" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://x.com/kachema94460" class="social-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="mailto:shepardmwamba@gmail.com" class="social-link" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="hero-image" data-aos="fade-left">
+      <img
+        src="image/Screenshot from 2026-05-26 23-30-24.png"
+        alt="Shepard Mwamba"
+        id="profileImg"
+      />
+    </div>
+  </div>
+  <div class="scroll-cue">
+    <i class="fa-solid fa-chevron-down"></i>
+    <span>scroll</span>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">// about</span>
+      <h2 class="section-title">Who I <span>Am</span></h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-text" data-aos="fade-right">
+        <p>
+          I'm a <strong>Computer Engineering student</strong> at the University of Zambia, passionate about using
+          technology to solve real problems on the African continent. My work spans AI integration,
+          mesh networking for rural communities, and full-stack web development.
+        </p>
+        <p>
+          Currently pursuing a AWS FROM AMAZON , GOOGLE CLOUD AND MANCHINE LEARNING  certification while building production AI systems that work
+          even in <strong>low-bandwidth, offline environments</strong> — because innovation shouldn't
+          require perfect infrastructure.
+        </p>
+        <p>
+          When I'm not coding, I'm mentoring young developers in Lusaka or exploring how
+          <strong>LLMs can be fine-tuned</strong> on local languages and curricula also waching football.
+        </p>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="num" data-target="3">0</span>
+            <span class="label">AI Projects Shipped</span>
+          </div>
+          <div class="stat-card">
+            <span class="num" data-target="5">0</span>
+            <span class="label">GitHub Repos</span>
+          </div>
+          <div class="stat-card">
+            <span class="num" data-target="2">0</span>
+            <span class="label">Certifications</span>
+          </div>
+          <div class="stat-card">
+            <span class="num" data-target="4">0</span>
+            <span class="label">Years Coding</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills-block" data-aos="fade-left">
+        <div class="skills-group">
+          <h3>// Core Skills</h3>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-head"><span>Python / AI/ML</span><span>88%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="88"></div></div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-head"><span>JavaScript / Web</span><span>82%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="82"></div></div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-head"><span>Networking / Cisco</span><span>75%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-head"><span>React / Node.js</span><span>78%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="78"></div></div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-head"><span>C++ / Systems</span><span>65%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="65"></div></div>
+          </div>
+        </div>
+        <div class="skills-group">
+          <h3>// Tools & Frameworks</h3>
+          <div class="tag-cloud">
+            <span class="tag">LangChain</span>
+            <span class="tag">OpenAI API</span>
+            <span class="tag">TensorFlow</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">Firebase</span>
+            <span class="tag">Docker</span>
+            <span class="tag">AWS</span>
+            <span class="tag">Tailwind</span>
+            <span class="tag">Vercel</span>
+            <span class="tag">SD-WAN</span>
+            <span class="tag">Mesh Networks</span>
+            <span class="tag">TCP/IP</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">// projects</span>
+      <h2 class="section-title">What I've <span>Built</span></h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="project-icon"><i class="fa-solid fa-brain"></i></div>
+        <h3 class="project-title">AI Education System</h3>
+        <p class="project-desc">
+          Offline-capable AI tutor aligned to the Zambian national syllabus. Features speech recognition,
+          adaptive quizzes, and works on 2G/offline via cached LLM responses.
+        </p>
+        <div class="project-tags">
+          <span class="project-tag">Python</span>
+          <span class="project-tag">LangChain</span>
+          <span class="project-tag">TTS</span>
+          <span class="project-tag">FastAPI</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/codevega01" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
+          <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+        </div>
+      </div>
+
+      <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="project-icon"><i class="fa-solid fa-dumbbell"></i></div>
+        <h3 class="project-title">Health & Gym Platform</h3>
+        <p class="project-desc">
+          Full-stack fitness app with BMI calculator, AI-powered form correction via webcam,
+          dynamic workout scheduler, and personalized nutrition recommendations.
+        </p>
+        <div class="project-tags">
+          <span class="project-tag">React</span>
+          <span class="project-tag">TensorFlow.js</span>
+          <span class="project-tag">Node.js</span>
+          <span class="project-tag">Firebase</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/codevega01" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
+          <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+        </div>
+      </div>
+
+      <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="project-icon"><i class="fa-solid fa-network-wired"></i></div>
+        <h3 class="project-title">Smart Village Mesh Network</h3>
+        <p class="project-desc">
+          Low-cost rural connectivity using Raspberry Pi nodes in a custom mesh topology.
+          Provides internet access to 3 villages with a single upstream connection.
+        </p>
+        <div class="project-tags">
+          <span class="project-tag">Networking</span>
+          <span class="project-tag">Raspberry Pi</span>
+          <span class="project-tag">OpenWRT</span>
+          <span class="project-tag">TCP/IP</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/codevega01" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
+          <a href="#" class="project-link"><i class="fa-solid fa-file-lines"></i> Case Study</a>
+        </div>
+      </div>
+
+      <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="project-icon"><i class="fa-solid fa-robot"></i></div>
+        <h3 class="project-title">LLM Chatbot (Multilingual)</h3>
+        <p class="project-desc">
+          GPT-4 powered chatbot fine-tuned for Bemba and Nyanja queries. Deployed on WhatsApp
+          Business API for maximum reach without requiring smartphones or apps.
+        </p>
+        <div class="project-tags">
+          <span class="project-tag">OpenAI</span>
+          <span class="project-tag">Python</span>
+          <span class="project-tag">WhatsApp API</span>
+          <span class="project-tag">NLP</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/codevega01" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
+          <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+        </div>
+      </div>
+
+      <div class="project-card" data-aos="fade-up" data-aos-delay="400">
+        <div class="project-icon"><i class="fa-solid fa-solar-panel"></i></div>
+        <h3 class="project-title">IoT Solar Monitor</h3>
+        <p class="project-desc">
+          Real-time solar panel efficiency tracker with predictive maintenance alerts.
+          ESP32-based sensors feed a live dashboard with anomaly detection via ML models.
+        </p>
+        <div class="project-tags">
+          <span class="project-tag">ESP32</span>
+          <span class="project-tag">MQTT</span>
+          <span class="project-tag">React</span>
+          <span class="project-tag">ML</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/codevega01" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
+          <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+        </div>
+      </div>
+
+      <div class="project-card" data-aos="fade-up" data-aos-delay="500">
+        <div class="project-icon"><i class="fa-solid fa-globe-africa"></i></div>
+        <h3 class="project-title">AfriPay Fintech App</h3>
+        <p class="project-desc">
+          Peer-to-peer mobile money transfer app supporting MTN MoMo and Airtel Money APIs.
+          Includes transaction analytics, group savings pools, and fraud detection.
+        </p>
+        <div class="project-tags">
+          <span class="project-tag">React Native</span>
+          <span class="project-tag">Node.js</span>
+          <span class="project-tag">PostgreSQL</span>
+          <span class="project-tag">MoMo API</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/codevega01" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
+          <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section id="timeline">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">// journey</span>
+      <h2 class="section-title">My <span>Timeline</span></h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="timeline">
+
+      <div class="timeline-item" data-aos="fade-right">
+        <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+        <div class="timeline-content">
+          <p class="timeline-date">2022 — Present</p>
+          <h3 class="timeline-title">Bachelor of Computer System Engineering</h3>
+          <p class="timeline-org">University of Zambia · Lusaka</p>
+          <p class="timeline-desc">Specializing in embedded systems, networking, and AI . Final-year project: AI-powered offline educational assistant for rural schools.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-right" data-aos-delay="100">
+        <div class="timeline-dot"><i class="fa-solid fa-certificate"></i></div>
+        <div class="timeline-content">
+          <p class="timeline-date">2024</p>
+          <h3 class="timeline-title">CCNA Certification</h3>
+          <p class="timeline-org">Cisco Networking Academy</p>
+          <p class="timeline-desc">Completed routing, switching, and network security modules. Practical labs on enterprise topology design and SD-WAN configuration.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-right" data-aos-delay="200">
+        <div class="timeline-dot"><i class="fa-solid fa-microchip"></i></div>
+        <div class="timeline-content">
+          <p class="timeline-date">2023</p>
+          <h3 class="timeline-title">AI for Everyone · DeepLearning.AI</h3>
+          <p class="timeline-org">Coursera</p>
+          <p class="timeline-desc">Studied LLMs, model fine-tuning, AI strategy, and responsible AI deployment in emerging markets.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-right" data-aos-delay="300">
+        <div class="timeline-dot"><i class="fa-solid fa-code"></i></div>
+        <div class="timeline-content">
+          <p class="timeline-date">2023 — Present</p>
+          <h3 class="timeline-title">Freelance Full-Stack Developer</h3>
+          <p class="timeline-org">Self-employed · Remote</p>
+          <p class="timeline-desc">Building custom web applications and AI integrations for SMEs across Zambia and South Africa. Stack: React, Node.js, Python, Firebase.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-right" data-aos-delay="400">
+        <div class="timeline-dot"><i class="fa-solid fa-users"></i></div>
+        <div class="timeline-content">
+          <p class="timeline-date">2022 — Present</p>
+          <h3 class="timeline-title">Tech Mentor</h3>
+          <p class="timeline-org">TechAfrica Youth Initiative · Lusaka</p>
+          <p class="timeline-desc">Mentoring  young developers in web development, AI fundamentals, and career development in tech. Weekly workshops and code reviews.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">// contact</span>
+      <h2 class="section-title">Get In <span>Touch</span></h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info" data-aos="fade-right">
+        <h3>// Let's Connect</h3>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div class="contact-item-text">
+            <label>Email</label>
+            <span>shepardmwamba@gmail.com</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+          <div class="contact-item-text">
+            <label>Phone</label>
+            <span>+260 975727792</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div class="contact-item-text">
+            <label>Location</label>
+            <span>Lusaka, Zambia</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+          <div class="contact-item-text">
+            <label>GitHub</label>
+            <span><a href="https://github.com/codevega01">github.com/codevega01</a></span>
+          </div>
+        </div>
+        <div style="margin-top:2rem;">
+          <h3>// Availability</h3>
+          <p style="color:var(--text2); font-size:0.9rem; margin-top:1rem; line-height:1.8;">
+            Open to <strong style="color:var(--green2)">internships</strong>,
+            <strong style="color:var(--green2)">freelance projects</strong>,
+            <strong style="color: var(--green2)">open-source collaborations</strong>,
+            <strong style="color: var(--green2)">hackathons</strong> and 
+            <strong style="color: var(--green2)">mentorship opportunities</strong>.
+            Response time: within 24 hours.
+          </p>
+        </div>
+      </div>
+
+      <form id="contactForm" action="https://formspree.io/f/xaqklrpb" method="POST" data-aos="fade-left">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" required/>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your email" required/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="subject"/>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="your can drop a message here or any idea..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">
+          <i class="fa-solid fa-paper-plane"></i> Send Message
+        </button>
+        <div id="formFeedback"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <p class="footer-logo">> Shepard_Mwamba<span style="color:var(--text3)">_</span></p>
+    <div class="footer-links">
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#timeline">Journey</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <p class="footer-copy">
+      &copy; <span id="year"></span> Shepard Mwamba · Built with <span style="color:var(--green)">&#9632;</span> in Lusaka, Zambia
+    </p>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button id="back-to-top" aria-label="Back to top">
+  <i class="fa-solid fa-chevron-up"></i>
+</button>
+
+<script src="app.js"></script>
+</body>
+</html>
